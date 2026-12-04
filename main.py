@@ -126,7 +126,9 @@ def main():
     }
     replay = render_replay(plt, out, DATA, (xx, yy, scaled_grid), X, y, train, val, scaler)
     metrics = {"class_order": SPECIES, "validation": scores, "binary": binary, "replay": replay}
-    (out / "metrics.json").write_text(json.dumps(metrics, indent=2) + "\n", encoding="utf-8")
+    (out / "metrics.json").write_text(
+        json.dumps(metrics, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
 
     if args.completed:
         names = ("logistic_regions.png", "logistic_probabilities.png", "forest_regions.png",

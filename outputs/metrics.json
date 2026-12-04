@@ -1,0 +1,236 @@
+{
+  "class_order": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "validation": {
+    "logistic": {
+      "correct": 41,
+      "total": 45,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          1
+        ],
+        [
+          0,
+          3,
+          12
+        ]
+      ],
+      "errors": [
+        {
+          "row": 133,
+          "petal_cm": [
+            5.1,
+            1.5
+          ],
+          "observed": "virginica",
+          "predicted": "versicolor"
+        },
+        {
+          "row": 134,
+          "petal_cm": [
+            5.6,
+            1.4
+          ],
+          "observed": "virginica",
+          "predicted": "versicolor"
+        },
+        {
+          "row": 77,
+          "petal_cm": [
+            5.0,
+            1.7
+          ],
+          "observed": "versicolor",
+          "predicted": "virginica"
+        },
+        {
+          "row": 106,
+          "petal_cm": [
+            4.5,
+            1.7
+          ],
+          "observed": "virginica",
+          "predicted": "versicolor"
+        }
+      ],
+      "probes": [
+        {
+          "petal_cm": [
+            5.0,
+            1.2
+          ],
+          "probability": [
+            0.013107328447742806,
+            0.8470678499905672,
+            0.1398248215616901
+          ]
+        },
+        {
+          "petal_cm": [
+            4.8,
+            1.8
+          ],
+          "probability": [
+            0.002396272998988343,
+            0.4022224042663434,
+            0.5953813227346683
+          ]
+        },
+        {
+          "petal_cm": [
+            4.95,
+            1.7
+          ],
+          "probability": [
+            0.002724936657960261,
+            0.4625965771827393,
+            0.5346784861593005
+          ]
+        }
+      ]
+    },
+    "forest": {
+      "correct": 43,
+      "total": 45,
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          1
+        ],
+        [
+          0,
+          1,
+          14
+        ]
+      ],
+      "errors": [
+        {
+          "row": 77,
+          "petal_cm": [
+            5.0,
+            1.7
+          ],
+          "observed": "versicolor",
+          "predicted": "virginica"
+        },
+        {
+          "row": 106,
+          "petal_cm": [
+            4.5,
+            1.7
+          ],
+          "observed": "virginica",
+          "predicted": "versicolor"
+        }
+      ],
+      "probes": [
+        {
+          "petal_cm": [
+            5.0,
+            1.2
+          ],
+          "probability": [
+            0.0,
+            0.38,
+            0.62
+          ]
+        },
+        {
+          "petal_cm": [
+            4.8,
+            1.8
+          ],
+          "probability": [
+            0.0,
+            0.4770952380952382,
+            0.5229047619047619
+          ]
+        },
+        {
+          "petal_cm": [
+            4.95,
+            1.7
+          ],
+          "probability": [
+            0.0,
+            0.5666666666666667,
+            0.4333333333333333
+          ]
+        }
+      ]
+    }
+  },
+  "binary": {
+    "coefficients": [
+      -0.6068884868231872,
+      2.794962156159847,
+      2.4374146967582386
+    ],
+    "intercept": -15.980358188671964,
+    "classes": [
+      "versicolor",
+      "virginica"
+    ],
+    "probes_cm": [
+      [
+        3.0,
+        5.0,
+        1.2
+      ],
+      [
+        3.0,
+        5.0,
+        1.5697832926958024
+      ],
+      [
+        3.0,
+        5.0,
+        1.9
+      ]
+    ],
+    "virginica_probability": [
+      0.28878029175385894,
+      0.5,
+      0.6910163358071103
+    ]
+  },
+  "replay": {
+    "epochs_verified": 301,
+    "gif_frames": 64,
+    "snapshots": [
+      {
+        "epoch": 0,
+        "train_correct": 28,
+        "validation_correct": 12
+      },
+      {
+        "epoch": 15,
+        "train_correct": 74,
+        "validation_correct": 31
+      },
+      {
+        "epoch": 300,
+        "train_correct": 102,
+        "validation_correct": 41
+      }
+    ],
+    "peak_validation_correct": 43,
+    "first_peak_epoch": 125
+  }
+}
