@@ -36,12 +36,3 @@ Iris 通过 scikit-learn 的 load_iris() 读取，无需另外下载。learning_
 | Task 4 | [关键状态和准确率](outputs/learning_replay.png)、[GIF 回放](outputs/learning_replay.gif) | 固定坐标与数据划分，读取 301 轮权重和偏置。静态图显示第 0、15、300 轮，GIF 含 64 个代表帧。 |
 
 Task 1 以随机种子 42 分层划分 105 个训练样本和 45 个验证样本，两种模型使用训练集拟合的同一个标准化器。逻辑回归分对 41/45，随机森林分对 43/45。Task 2–3 使用全部 100 个 versicolor 和 virginica 样本拟合三特征模型，用来理解模型几何。Task 4 复算的 301 轮准确率均与课程记录一致。[metrics.json](outputs/metrics.json) 保存验证混淆矩阵、误分坐标、概率探针及回放计数。
-
-## 发布代码
-
-从项目压缩包解压后，在含 .git 的项目根目录打开终端。创建空的 GitHub 仓库后，把下列命令里的 URL 换成仓库地址，再执行以保留提交历史。可以先用 git log --oneline 查看本地记录。
-
-~~~bash
-git remote add origin https://github.com/USERNAME/REPOSITORY.git
-git push -u origin main
-~~~

@@ -122,7 +122,9 @@ def main():
         "intercept": float(model3.intercept_[0]),
         "classes": [SPECIES[i] for i in model3.classes_],
         "probes_cm": binary_probe.tolist(),
-        "virginica_probability": model3.predict_proba(binary_probe)[:, 1].tolist(),
+        "virginica_probability": model3.predict_proba(binary_probe)[
+            :, np.flatnonzero(model3.classes_ == SPECIES.index("virginica")).item()
+        ].tolist(),
     }
     replay = render_replay(plt, out, DATA, (xx, yy, scaled_grid), X, y, train, val, scaler)
     metrics = {"class_order": SPECIES, "validation": scores, "binary": binary, "replay": replay}
