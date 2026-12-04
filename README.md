@@ -2,16 +2,26 @@
 
 使用 Matplotlib 比较逻辑回归和随机森林在 Iris 花瓣特征上的预测，再用三维图解释二分类概率。Task 4 回放课件保存的线性分类器状态，展示训练期间的类别区域和准确率变化。
 
-## 运行
+## 依赖与运行
 
-已在 Windows、Python 3.14.0 下验证。推荐使用独立的 Python 环境。在项目根目录运行：
+已在 Windows、Python 3.14.0 下验证。下表的最低版本与 [requirements.txt](requirements.txt) 一致，实测版本用于复现实验报告中的结果。
+
+| 依赖 | 最低版本 | 实测版本 |
+| --- | --- | --- |
+| NumPy | 1.26 | 2.3.4 |
+| Matplotlib | 3.8 | 3.11.0 |
+| scikit-learn | 1.4 | 1.9.0 |
+| SciPy | 1.11 | 1.18.0 |
+| Pillow | 10.0 | 12.2.0 |
+
+推荐使用独立的 Python 环境。在项目根目录运行以下命令。第一条安装依赖，第二条生成并检查 Task 1–4 的输出。
 
 ~~~bash
 python -m pip install -r requirements.txt
 python main.py --completed
 ~~~
 
-使用非交互式 Agg 后端，无需图形界面。默认输出到 outputs，也可以传入 --out 指定其他目录。全部结果可重新生成。
+使用非交互式 Agg 后端，无需图形界面。默认把 7 张 PNG、1 个 GIF 和 metrics.json 写入 outputs/。也可用 python main.py --completed --out outputs-check 写到其他目录。
 
 ## 文件结构
 
@@ -20,7 +30,7 @@ python main.py --completed
 | [main.py](main.py) | 读数据、划分验证集、拟合模型、生成 Task 1–3 图和实验指标 |
 | [tasks.py](tasks.py) | 四个基础绘图函数及 Task 4 的状态绘图 |
 | [replay.py](replay.py) | 读取已保存的模型参数，核对逐轮准确率，生成静态图和 GIF |
-| [requirements.txt](requirements.txt) | 本次运行使用的依赖版本 |
+| [requirements.txt](requirements.txt) | 安装依赖清单及最低版本 |
 | [data/](data/) | 课程提供的 301 组模型参数和相应准确率记录 |
 | [outputs/](outputs/) | Task 1–4 图、动图及数值结果 |
 
